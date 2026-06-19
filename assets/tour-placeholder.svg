@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#00c2b8" offset="0"/>
+      <stop stop-color="#ffb703" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="180" cy="150" r="110" fill="rgba(255,255,255,0.22)"/>
+  <circle cx="980" cy="220" r="150" fill="rgba(255,255,255,0.16)"/>
+  <path d="M0 600 C250 500 420 700 650 610 C870 525 990 570 1200 500 L1200 800 L0 800 Z" fill="rgba(255,255,255,0.20)"/>
+  <text x="600" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="white">Featured Tour</text>
+  <text x="600" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.86)">Replace with approved real photo</text>
+</svg>

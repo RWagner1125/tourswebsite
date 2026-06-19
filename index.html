@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junkanoo Stays & Tours</title>
+  <meta name="description" content="A GitHub Pages-ready company website for island stays, tours, villas, and experiences." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">JS</span>
+        <span>Junkanoo Stays & Tours</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#stays">Stays</a>
+        <a href="#tours">Tours</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Book Now</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Island stays • tours • local experiences</p>
+        <h1>Plan your getaway with real island experiences.</h1>
+        <p class="hero-text">
+          Discover comfortable stays, glass-bottom adventures, villa escapes,
+          and local cultural experiences built for travelers who want more than
+          a basic vacation.
+        </p>
+        <div class="hero-actions">
+          <a href="#stays" class="btn primary">Explore Stays</a>
+          <a href="#tours" class="btn secondary">View Tours</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-image"></div>
+        <h2>Featured Experience</h2>
+        <p>Glass Bottom Tour with coastal views, clear water, and local guide support.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="stays">
+      <div class="section-heading">
+        <p class="eyebrow">Where to stay</p>
+        <h2>Featured stays</h2>
+        <p>Use these cards for villas, studios, hostel stays, or verified property listings.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-image villa"></div>
+          <div class="card-body">
+            <span class="tag">Villa</span>
+            <h3>Private Island Villa</h3>
+            <p>Spacious villa option for families, couples, or groups looking for privacy and comfort.</p>
+            <a href="#contact">Request details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image studio"></div>
+          <div class="card-body">
+            <span class="tag">Studio</span>
+            <h3>Modern Studio Stay</h3>
+            <p>Simple, clean studio lodging for travelers who want an affordable base near local attractions.</p>
+            <a href="#contact">Check availability</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image hostel"></div>
+          <div class="card-body">
+            <span class="tag">Hostel</span>
+            <h3>Hostel Boat Stay</h3>
+            <p>A unique stay option for guests who want something memorable, social, and close to the water.</p>
+            <a href="#contact">Learn more</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="tours">
+      <div class="section-heading">
+        <p class="eyebrow">What to do</p>
+        <h2>Popular tours</h2>
+        <p>Swap the placeholder blocks with approved photos from your verified image source.</p>
+      </div>
+
+      <div class="tour-list">
+        <article class="tour">
+          <div>
+            <span class="tag">Culture</span>
+            <h3>Junkanoo Bus Experience</h3>
+            <p>Local sightseeing, music, color, and cultural stops designed for first-time visitors.</p>
+          </div>
+          <a href="#contact" class="small-btn">Book</a>
+        </article>
+
+        <article class="tour">
+          <div>
+            <span class="tag">Water</span>
+            <h3>Glass Bottom Tour</h3>
+            <p>Clear-water viewing, reef scenery, and a guided coastal ride.</p>
+          </div>
+          <a href="#contact" class="small-btn">Book</a>
+        </article>
+
+        <article class="tour">
+          <div>
+            <span class="tag">Custom</span>
+            <h3>Private Group Package</h3>
+            <p>Build a custom stay-and-tour package for families, retreats, or small groups.</p>
+          </div>
+          <a href="#contact" class="small-btn">Plan</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section" id="about">
+      <div>
+        <p class="eyebrow">Why book with us</p>
+        <h2>Verified stays, clear communication, and local support.</h2>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <strong>Verified listings</strong>
+          <p>Replace placeholder content with only approved photos and accurate property details.</p>
+        </div>
+        <div class="feature">
+          <strong>Simple booking path</strong>
+          <p>Visitors can request details, availability, and package information from one page.</p>
+        </div>
+        <div class="feature">
+          <strong>Mobile-ready design</strong>
+          <p>This site is responsive and ready to publish through GitHub Pages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">Start planning</p>
+        <h2>Request a booking or tour quote</h2>
+        <form action="https://formspree.io/f/your-form-id" method="POST">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Interested in
+            <select name="interest">
+              <option>Villa stay</option>
+              <option>Studio stay</option>
+              <option>Hostel boat</option>
+              <option>Junkanoo Bus Experience</option>
+              <option>Glass Bottom Tour</option>
+              <option>Custom package</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell us dates, number of guests, and what you want to book."></textarea>
+          </label>
+          <button type="submit" class="btn primary">Send Request</button>
+        </form>
+        <p class="form-note">
+          Replace the Formspree URL with your real form endpoint before publishing.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Junkanoo Stays & Tours. All rights reserved.</p>
+    <p class="footer-note">Built for GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
